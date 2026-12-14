@@ -14,7 +14,7 @@
 A bit about me:
 
 -  🇺🇸 Nationality: United States of America
-- 🔭 Coding Languages: Javascrip, Python, C#
+- 🔭 Coding Languages: Javascript, Python, C#
 - 🌱 Currently Employed as a Quality Assurance, Compliance, and Training Specialist
 - 🌱 Previously Employed as a Full-Stack Developer in health-tech
 - :books: Fascinated by AI's impact on medicine, specifically the treatment of neuro-diagnoses
@@ -22,7 +22,6 @@ A bit about me:
 - ⚡ Personal interests: Graphic arts, fighting for food justice/equality, and advocating for increased neurodiversity awareness in the workplace.
 
 
-[![Contact me on Codementor](https://www.codementor.io/m-badges/oigwefrx/find-me-on-cm-b.svg)](https://www.codementor.io/@oigwefrx?refer=badge)
 
 
 
